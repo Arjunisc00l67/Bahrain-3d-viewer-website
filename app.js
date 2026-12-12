@@ -116,3 +116,9 @@ renderer.setAnimationLoop(now => {
   $('dist').textContent = (u * 5.412).toFixed(2) + ' km';
   renderer.render(scene, camera);
 });
+
+$('spin').onclick = () => {
+  if (driving) view(70, 85, 100);
+  controls.autoRotate = !controls.autoRotate;
+  $('spin').setAttribute('aria-pressed', controls.autoRotate);
+};
