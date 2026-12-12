@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bahrain International Circuit in 3D</title>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="scene" aria-label="3D model of the circuit. Drag to rotate, scroll to zoom."></canvas>
+<header>
+  <h1>Bahrain International Circuit</h1>
+  <p>Sakhir. Grand Prix layout, 5.412 km, 15 turns.</p>
+  <p id="hint">Drag to rotate, right-drag to pan, scroll or pinch to zoom.</p>
+</header>
+<nav>
+  <button id="orbit">Overview</button>
+  <button id="top">Top view</button>
+  <button id="drive" aria-pressed="false">Drive a lap</button>
+  <label>Speed <input id="speed" type="range" min="0.5" max="4" step="0.5" value="1"></label>
+  <output id="dist">0.00 km</output>
+</nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="track-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
