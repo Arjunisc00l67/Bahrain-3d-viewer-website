@@ -53,7 +53,7 @@ for (const s of [-1, 1]) {
 ribbon(-W, W, 0.09, i => i < 3 ? white : null); // start line
 
 const ground = new THREE.Mesh(new THREE.PlaneGeometry(1400, 1400),
-  new THREE.MeshBasicMaterial({color: 0x9c7650}));
+  new THREE.MeshBasicMaterial({color: 0xFF1801}));
 ground.rotation.x = -Math.PI / 2;
 ground.position.y = -0.2;
 scene.add(ground);
