@@ -1,6 +1,6 @@
 # Bahrain International Circuit 3D viewer
 
-An interactive 3D view of the Sakhir Grand Prix layout: orbit, top view and a follow-camera lap.
+The user can pan, zoom in and out and look at different perpectives of the Bahrain international circuit
 
 ## Run
 Open `index.html` in a browser (an internet connection is needed to load Three.js).
