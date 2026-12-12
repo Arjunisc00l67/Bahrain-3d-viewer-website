@@ -73,7 +73,7 @@ for (let i = 20; i < N; i += 40) {
 }
 
 const car = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.35, 1.4),
-  new THREE.MeshBasicMaterial({color: 0x00d5ff}));
+  new THREE.MeshBasicMaterial({color: 0xffd400}));
 scene.add(car);
 
 let driving = false, u = 0, last = performance.now();
